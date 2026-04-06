@@ -1,0 +1,67 @@
+.app {
+  padding: 20px;
+  font-family: Arial;
+}
+
+.join input {
+  margin-right: 5px;
+  padding: 5px;
+}
+
+.join button {
+  padding: 5px 10px;
+}
+
+.chat-box {
+  margin-top: 15px;
+  border: 1px solid #ccc;
+  height: 300px;
+  overflow-y: auto;
+  padding: 10px;
+  background: #f9f9f9;
+  border-radius: 10px;
+}
+
+.msg {
+  display: flex;
+  margin-bottom: 10px;
+}
+
+.msg.left {
+  justify-content: flex-start;
+}
+
+.msg.right {
+  justify-content: flex-end;
+}
+
+.bubble {
+  padding: 8px 12px;
+  border-radius: 15px;
+  max-width: 60%;
+  background: #e5e5ea;
+}
+
+.msg.right .bubble {
+  background: #4caf50;
+  color: white;
+}
+
+.name {
+  font-size: 12px;
+  font-weight: bold;
+}
+
+.input-box {
+  margin-top: 10px;
+}
+
+.input-box input {
+  width: 70%;
+  padding: 5px;
+  margin-right: 5px;
+}
+
+.input-box button {
+  padding: 5px 10px;
+}
